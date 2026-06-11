@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog do Equilíbrio - Equilíbrio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🌿 Equilíbrio</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Produção</a></li>
+                <li><a href="meio-ambiente.html">Meio Ambiente</a></li>
+                <li><a href="equilibrio.html" class="active">Equilíbrio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>O Equilíbrio Necessário</h1>
+            <p>Como combinar produção eficiente e preservação ambiental de forma sustentável.</p>
+        </section>
+
+        <section class="content">
+            <h2>O que é Equilíbrio?</h2>
+            <p>O <strong>equilíbrio</strong> ocorre quando a produção atende às necessidades humanas sem comprometer os recursos naturais e o meio ambiente.</p>
+            
+            <img src="images/equilibrio-ia.jpg" alt="Equilíbrio entre produção e meio ambiente gerado por IA">
+
+            <h2>Práticas Sustentáveis</h2>
+            <p>Exemplos incluem agricultura orgânica, energia renovável, economia circular e políticas de redução de impacto ambiental. A conscientização é a chave.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Blog do Equilíbrio | Feito com 💚 e 🌍</p>
+    </footer>
+</body>
+</html>
