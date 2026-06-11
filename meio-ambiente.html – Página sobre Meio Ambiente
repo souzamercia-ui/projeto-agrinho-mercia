@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog do Equilíbrio - Meio Ambiente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🌿 Equilíbrio</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Produção</a></li>
+                <li><a href="meio-ambiente.html" class="active">Meio Ambiente</a></li>
+                <li><a href="equilibrio.html">Equilíbrio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Preservando o Meio Ambiente</h1>
+            <p>Importância de conservar recursos naturais e reduzir impactos negativos.</p>
+        </section>
+
+        <section class="content">
+            <h2>O que é Meio Ambiente?</h2>
+            <p>O <strong>meio ambiente</strong> é o conjunto de condições naturais que sustentam a vida. Inclui ar, água, solo, fauna e flora.</p>
+            
+            <img src="images/meio-ambiente-ia.jpg" alt="Meio ambiente preservado gerado por IA">
+
+            <h2>Problemas Globais</h2>
+            <p>Poluição, desmatamento e mudanças climáticas são desafios que afetam o equilíbrio entre produção e natureza. A consciência ambiental é essencial.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Blog do Equilíbrio | Feito com 💚 e 🌍</p>
+    </footer>
+</body>
+</html>
